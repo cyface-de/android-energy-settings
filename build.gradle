@@ -58,7 +58,7 @@ ext {
 
     // Other dependencies
     materialDialogsVersion = '3.3.0'
-    protobufVersion = '4.37.0' // For Proto Datastore. Maybe keep in sync with other versions.
+    protobufVersion = '4.37.1' // For Proto Datastore. Maybe keep in sync with other versions.
 
     // Testing
     junitVersion = "1.3.0"
